@@ -115,6 +115,10 @@ Note: The Preparatory Class program (called CPGE in French) corresponds to two y
  <h3> Conferences and workshops </h3>
  <ul> 
 
+ <li> ... To be updated ...</i>
+ <br> 
+ </li>
+
  <li> December 2023: <b>Open Problems in the Astrophysics of Gas Giants</b> conference <i>(Puerto Natales, Chile)</i>
  <br> Contributed talk: Architecture of planetary systems: How do inner low-mass planets form?
  </li>

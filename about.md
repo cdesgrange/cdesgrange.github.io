@@ -4,7 +4,7 @@ title: about me
 permalink: /about/
 ---
 <p align="center">
-<img src="/fig/celia_vlt-ut3.jpg" width="248" >
+<img src="/fig/celia_vlt-ut3.jpg" width="320" >
 </p>
 
 My name is Célia, I am a French girl of 27 years old born in Strasbourg.

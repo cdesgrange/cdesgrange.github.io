@@ -115,7 +115,7 @@ Note: The Preparatory Class program (called CPGE in French) corresponds to two y
  <h3> Conferences and workshops </h3>
  <ul> 
 
- <li> ... To be updated ...</i>
+ <li> ... To be completed ...</i>
  <br> 
  </li>
 
@@ -166,6 +166,9 @@ Note: The Preparatory Class program (called CPGE in French) corresponds to two y
  
  <h3> Outreach </h3>
  <ul>  
+  <li> ... To be completed ...</i>
+ <br> 
+ </li>
  <li> Talk "First discoveries in exoplanets" during the open day of the Max Planck Institute for Astronomy (October 2023),
  <i>  Heidelberg, Germany </i>  
  </li> 
